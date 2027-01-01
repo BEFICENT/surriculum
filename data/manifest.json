@@ -1,11 +1,11 @@
 {
-  "dataVersion": "b4bce34031abc16c",
-  "generatedAt": "2026-12-30T11:26:54Z",
+  "dataVersion": "b62d512286cdab1c",
+  "generatedAt": "2027-01-01T11:58:41Z",
   "generatedBy": "tools.data_pipeline.build_manifest",
   "inputs": {
     "jsonl": {
       "count": 728,
-      "hash": "72d3b4c02d5ff388"
+      "hash": "19c67ee494452c20"
     },
     "json": {
       "courses/schedule_subjects.json": "c6f94694d504937e"
@@ -34,6 +34,6 @@
     "202502": "738a374a487b52d2",
     "202503": "6f396194d45e3451",
     "202601": "f8532d8a1684d417",
-    "202602": "8f24d363379dab95"
+    "202602": "336bfe74c55f56f0"
   }
 }
